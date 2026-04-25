@@ -20,7 +20,7 @@ public class FileProperties implements FileIO {
     
     @Override
     public void writeToFile(String filename) throws IOException {
-        property    .store(new FileWriter(filename), "File Properties");
+        property.store(new FileWriter(filename), "File Properties");
     }
 
     @Override

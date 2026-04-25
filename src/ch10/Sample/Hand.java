@@ -41,9 +41,9 @@ public enum Hand {
         if (this == h) {
             return 0;
         } else if ((this.handvalue + 1) % 3 == h.handvalue) {
-            return 1;
+            return 1; // this가 이김
         } else {
-            return -1;
+            return -1;  // this가 짐
         }
     }
 
