@@ -7,7 +7,7 @@ public class Main {
             for (int hour = 0; hour < 24; hour++) {
                 frame.setClock(hour);   // 시간 설정 
                 try {
-                    Thread.sleep(1000);
+                    Thread.sleep(1000); // 1초
                 } catch (InterruptedException e) {
                 }
             }
