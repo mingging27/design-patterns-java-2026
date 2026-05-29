@@ -1,4 +1,4 @@
-package ch20.A1;
+package hw.ch20;
 
 import java.io.IOException;
 import java.nio.file.Files;
