@@ -6,6 +6,7 @@ import java.awt.Canvas;
 import java.awt.Color;
 import java.awt.Graphics;
 
+// Canvas 상속, Drawable 인터페이스 구현
 public class DrawCanvas extends Canvas implements Drawable {
     // 그리는 색 
     private Color color = Color.red;

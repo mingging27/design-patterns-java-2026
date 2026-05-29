@@ -11,7 +11,7 @@ public class MacroCommand implements Command {
     @Override
     public void execute() {
         for (Command cmd: commands) {
-            cmd.execute();
+            cmd.execute();  // Command의 execute()를 호출 (재귀적 호출)
         }
     }
 
@@ -20,13 +20,13 @@ public class MacroCommand implements Command {
         if (cmd == this) {
             throw new IllegalArgumentException("infinite loop caused by append");
         }
-        commands.push(cmd);
+        commands.push(cmd); // Command를 배열의 마지막에 추가
     }
 
     // 마지막 명령을 삭제
     public void undo() {
         if (!commands.isEmpty()) {
-            commands.pop();
+            commands.pop(); // 마지막 Command를 배열에서 제거
         }
     }
 
