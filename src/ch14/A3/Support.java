@@ -18,12 +18,12 @@ public abstract class Support {
     // 트러블 해결 절차를 결정한다 
     public void support(Trouble trouble) {
         for (Support obj = this; true; obj = obj.next) {
-            if (obj.resolve(trouble)) {
+            if (obj.resolve(trouble)) { // 성공
                 obj.done(trouble);
-                break;
-            } else if (obj.next == null) {
-                obj.fail(trouble);
-                break;
+                break; // 루프 탈출
+            } else if (obj.next == null) { // 현재 obj가 마지막인지 확인
+                obj.fail(trouble);  // 실패
+                break;  // 루프 탈출
             }
         }
     }
